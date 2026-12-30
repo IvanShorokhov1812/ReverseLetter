@@ -1,8 +1,12 @@
+import java.util.Scanner;
+
 public class ReverseLetter {
 
     public static void main(String[] args) {
-        String a = "J@va the be$t!123";
-
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Введите строку, которую нужно перевернуть: ");
+        String a = sc.nextLine();
+        sc.close();
         String result = reverse(a);
 
         System.out.println(result);
